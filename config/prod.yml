@@ -1,0 +1,5 @@
+environment: PROD
+database: TELCO_PROD
+warehouse: TELCO_PROD_LOAD_WH
+role: TELCO_PROD_ENGINEER
+s3_prefix: telco/prod/

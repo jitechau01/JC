@@ -1,0 +1,7 @@
+-- Needs ACCOUNTADMIN. Fill in the IAM role ARN and bucket, then uncomment.
+-- create storage integration if not exists TELCO_{{ env }}_S3_INT
+--   type = external_stage
+--   storage_provider = 'S3'
+--   enabled = true
+--   storage_aws_role_arn = 'arn:aws:iam::<account-id>:role/<role-name>'
+--   storage_allowed_locations = ('s3://<bucket>/telco/');

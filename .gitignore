@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+mvenv/
+
+# Secrets - never commit
+.env
+*.pem
+*.p8
+profiles.yml
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# Airflow
+airflow/logs/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# OS / editor
+.DS_Store
+.vscode/

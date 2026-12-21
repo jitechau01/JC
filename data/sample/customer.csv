@@ -1,0 +1,4 @@
+customer_id,customer_name,phone,city,plan_type
+C001,amit sharma,9810012345,noida,postpaid
+C002,priya verma,9899054321,delhi,prepaid
+C003,rahul singh,9711098765,gurgaon,postpaid

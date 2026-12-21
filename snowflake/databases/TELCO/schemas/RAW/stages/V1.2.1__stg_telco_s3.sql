@@ -1,0 +1,5 @@
+-- Uncomment after the storage integration exists
+-- create stage if not exists TELCO_{{ env }}.RAW.STG_TELCO_S3
+--   url = 's3://<bucket>/telco/'
+--   storage_integration = TELCO_{{ env }}_S3_INT
+--   file_format = TELCO_{{ env }}.RAW.FF_CSV;

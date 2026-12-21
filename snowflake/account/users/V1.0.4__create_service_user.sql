@@ -1,0 +1,7 @@
+-- Service user for CI/CD (key-pair auth, no password)
+-- create user if not exists TELCO_{{ env }}_CICD_USER
+--   type = service
+--   default_role = TELCO_{{ env }}_ENGINEER
+--   default_warehouse = TELCO_{{ env }}_LOAD_WH
+--   rsa_public_key = '<public key>';
+-- grant role TELCO_{{ env }}_ENGINEER to user TELCO_{{ env }}_CICD_USER;

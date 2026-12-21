@@ -1,0 +1,4 @@
+-- Uncomment after the stage exists (auto_ingest needs S3 event notifications)
+-- create pipe if not exists TELCO_{{ env }}.RAW.PIPE_CUSTOMER auto_ingest = true as
+--   copy into TELCO_{{ env }}.RAW.CUSTOMER (customer_id, customer_name, phone, city, plan_type, file_name)
+--   from (select $1, $2, $3, $4, $5, metadata$filename from @TELCO_{{ env }}.RAW.STG_TELCO_S3/customer/);

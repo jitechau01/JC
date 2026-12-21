@@ -1,0 +1,7 @@
+snowflake-connector-python
+snowflake-cli
+schemachange
+dbt-snowflake
+boto3
+pandas
+pytest

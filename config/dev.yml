@@ -1,0 +1,5 @@
+environment: DEV
+database: TELCO_DEV
+warehouse: TELCO_DEV_LOAD_WH
+role: TELCO_DEV_ENGINEER
+s3_prefix: telco/dev/

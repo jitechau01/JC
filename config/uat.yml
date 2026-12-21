@@ -1,0 +1,5 @@
+environment: UAT
+database: TELCO_UAT
+warehouse: TELCO_UAT_LOAD_WH
+role: TELCO_UAT_ENGINEER
+s3_prefix: telco/uat/
